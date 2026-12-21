@@ -1,6 +1,6 @@
 # Student Password Strength Checker (CS-181L Assign 04)
 
-**Roll Number:** `[RollNo]`
+**Roll Number:** `2604271`
 
 ## Project Description
 This project is a simple, interactive password strength checker webpage developed for CS-181L (Application of Information & Communication Technologies Lab) Assignment 04. It demonstrates basic DOM selection, event handling, and conditional logic using JavaScript.
